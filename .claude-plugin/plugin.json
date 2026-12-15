@@ -1,14 +1,14 @@
 {
   "name": "maia",
   "displayName": "MAIA",
-  "version": "1.0.0",
-  "description": "Geospatial research engine for US places: find parcels and properties that match your criteria, their owners, zoning and what is near them, as a map and a table.",
+  "version": "1.1.0",
+  "description": "Geospatial research engine for US places: find parcels, properties and businesses that match your criteria, look up the records of one address, and build maps and tables with owners and contacts where your MAIA account has projects.",
   "author": {
     "name": "MAIA Analytics",
     "email": "support@maia-analytics.com",
     "url": "https://www.maia-analytics.com"
   },
-  "homepage": "https://www.maia-analytics.com/docs/mcp/connect",
+  "homepage": "https://www.maia-analytics.com/install",
   "repository": "https://github.com/MAIA-Analytics/maia-plugin",
   "license": "MIT",
   "keywords": [
@@ -20,8 +20,8 @@
     "maps"
   ],
   "icon": "./logo.png",
-  "documentationUrl": "https://www.maia-analytics.com/docs/mcp/connect",
-  "supportUrl": "https://www.maia-analytics.com/docs/mcp/connect",
+  "documentationUrl": "https://www.maia-analytics.com/install",
+  "supportUrl": "https://www.maia-analytics.com/install",
   "privacyPolicyUrl": "https://www.maia-analytics.com/privacy",
   "termsOfServiceUrl": "https://www.maia-analytics.com/terms"
 }
